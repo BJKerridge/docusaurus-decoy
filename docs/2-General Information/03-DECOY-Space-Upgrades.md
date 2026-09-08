@@ -6,29 +6,18 @@ title: DECOY Space & Upgrades
 description: What's where, and how to use it
 ---
 
-The home of DECOY is the Fortizar [T8H-66](https://evemaps.dotlan.net/map/Querious/T8H-66#sec) in Querious.
+The home of DECOY is the Fortizar [K-6K16](https://evemaps.dotlan.net/map/Delve/K-6K16#npc) in Delve.
 
 |System|Sec|Citadel|Minor|Major|Explo|Ore|Other|
 |-|-|-|-|-|-|-|-|
 |K-6K16|-0.43|Fort |-|2|-|Zydrine 1|Ansi|
 |F-TE1T|-0.73|Astra|-|3|3|-|Ice|
 |J-LPX7|-0.69|Astra|-|3|-|Nocxium 2|-|
-|QY6-RK|-0.60|Astra|-|1|-|-|Ice|
+|QY6-RK|-0.60|Astra|-|3|-|-|Ice|
 |W-KQPI|-0.59|Astra|-|3|-|-|Ice|
-|PUIG-F|-0.67|Astra|-|1|-|Megacyte 2|-|
+|PUIG-F|-0.67|Astra|-|3|-|Zydrine 1|-|
 |0-HDC8|-0.72|Astra|-|3|-|-|Ice + A0|
 |SVM-3K|-0.63|Astra|-|1|-|-|-|
-
-We also hold sov in a constellation in Querious:
-
-|System|Sec|Citadel|Minor|Major|Explo|Ore|Other|
-|-|-|-|-|-|-|-|-|
-|A2-V27|-0.39|Fort|-|3|-|-|Ice|
-|O3L-95|-0.37|Astra|-|1|-|Nocxium 2|-|
-|A3-LOG|-0.26|Astra|-|1|-|Megacyte 2|-|
-|T8H-66|-0.31|Fort|-|1|-|Zydrine 1|-|
-|7V-KHW|-0.17|Astra|-|1|-|Isogen 2|-|
-|0-WT2D|-0.12|Astra|-|1|-|Zydrine 2|-|
 
 ---
 
