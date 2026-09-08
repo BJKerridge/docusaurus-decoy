@@ -29,12 +29,12 @@ The home of DECOY is the Fortizar [K-6K16](https://evemaps.dotlan.net/map/Delve/
 - [Blueprint Copy Optimization](https://everef.net/types/43729) - 42% reduction in Blueprint Copy times
 - [Invention Optimization](https://everef.net/types/43722) - 42% reduction in Invention times
 
-### K-6K16 - WTB Sotiyo
+### K-6K16 - WTB Sotiyo (Raitaru)
 - [Advanced Component](https://everef.net/types/43867) → T2 Cap Components, T1 Battleship Components, Data Interfaces + T3 Components
 - [Basic Large Ship](https://everef.net/types/43732) → T1 + Faction Battleships, Orca, Bowhead
 - [Structure](https://everef.net/types/43875) → Structures, structure modules, structure rigs.
 
-### K-6K16 - TATARA
+### K-6K16 - TATARA (The Reprocessing One)
 - [Reactor Efficiency](https://everef.net/types/46496) → Reactions
 - [Reprocessing Monitor](https://everef.net/types/46639) → Reprocessing
 
