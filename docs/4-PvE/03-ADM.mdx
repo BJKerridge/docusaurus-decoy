@@ -80,10 +80,10 @@ export const SovereigntyMap = () => {
   // level: 0–5, proportion of that half-circle to fill
   // Replace indexArc with this segment generator
 const arcSegments = (cx, cy, side, level) => {
-  const arcRadius = 35;
+  const arcRadius = 30;
   const N = 5;
   const TOTAL_SWEEP = 140;  // degrees each side covers
-  const GAP_DEG = 15;        // gap between individual segments
+  const GAP_DEG = 20;        // gap between individual segments
   const segSweep = (TOTAL_SWEEP - GAP_DEG * (N - 1)) / N;
 
   const toRad = deg => (deg * Math.PI) / 180;
@@ -124,9 +124,9 @@ const arcSegments = (cx, cy, side, level) => {
   const minX = Math.min(...xs), maxX = Math.max(...xs);
   const minY = Math.min(...ys), maxY = Math.max(...ys);
 
-  const PAD    = 70;
+  const PAD    = 35;
   const nodeR  = 25;
-  const arcR   = nodeR + 9;  // arc sits outside the node circle
+  const arcR   = nodeR + 0;  // arc sits outside the node circle
   const scaleX = xs.length > 1 ? (CANVAS_W - PAD * 2) / (maxX - minX || 1) : 1;
   const scaleY = ys.length > 1 ? (CANVAS_H - PAD * 2) / (maxY - minY || 1) : 1;
   const scale  = Math.min(scaleX, scaleY); // uniform scale to fit both axes
@@ -175,8 +175,6 @@ const arcSegments = (cx, cy, side, level) => {
     if (y + TH > contRect.height - 4) y = (e.clientY - contRect.top)  - TH - 14;
     if (x < 4) x = 4;
     if (y < 4) y = 4;
-
-    const isOurSov = structEntry?.claim?.alliance?.alliance_id === 99012410;
 
     setTooltip({ s, mapEntry, structEntry, adm, color, milIdx, indIdx, x, y });
   };
@@ -260,6 +258,9 @@ const arcSegments = (cx, cy, side, level) => {
             const hasSov = !!structEntry?.claim;
             const milIdx = structEntry?.claim.alliance.development?.military_level ?? 0;
             const indIdx = structEntry?.claim.alliance.development?.industrial_level ?? 0;
+                const OUR_ALLIANCE_IDS = [99012410, 99011279];
+    const allianceId = structEntry?.claim?.alliance?.alliance_id;
+    const isOurSov = allianceId != null && OUR_ALLIANCE_IDS.includes(allianceId);
 
 
 
@@ -276,26 +277,26 @@ const arcSegments = (cx, cy, side, level) => {
                 )}
 
                 {/* Military index — left, cyan */}
-                {structEntry?.claim?.alliance?.alliance_id === 99012410 && arcSegments(cx, cy, 'left', milIdx).map((seg, i) => (
+                {isOurSov && arcSegments(cx, cy, 'left', milIdx).map((seg, i) => (
                   <path
                     key={`mil-${i}`}
                     d={seg.d}
                     fill="none"
                     stroke={seg.filled ? '#06b6d4' : '#1e3a5f'}
-                    strokeWidth={6}
+                    strokeWidth={5}
                     strokeLinecap="round"
                     opacity={seg.filled ? 0.9 : 0.4}
                   />
                 ))}
 
                 {/* Industry index — right, magenta */}
-                {structEntry?.claim?.alliance?.alliance_id === 99012410 && arcSegments(cx, cy, 'right', indIdx).map((seg, i) => (
+                {isOurSov && arcSegments(cx, cy, 'right', indIdx).map((seg, i) => (
                   <path
                     key={`ind-${i}`}
                     d={seg.d}
                     fill="none"
                     stroke={seg.filled ? '#c026d3' : '#2d1a3a'}
-                    strokeWidth={6}
+                    strokeWidth={5}
                     strokeLinecap="round"
                     opacity={seg.filled ? 0.9 : 0.4}
                   />
