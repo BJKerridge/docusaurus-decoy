@@ -6,7 +6,9 @@ title: DECOY Space & Upgrades
 description: What's where, and how to use it
 ---
 
-The home of DECOY is the Fortizar [K-6K16](https://evemaps.dotlan.net/map/Delve/K-6K16#npc) in Delve.
+The home of DECOY is the Fortizar [UEXO-Z](https://evemaps.dotlan.net/map/Delve/UEXO-Z#npc) in Delve.
+
+We will be staging here until the Strategic Index of the UEXO-Z constellation reaches 3, and we secure an ansiblex between here and K-6.
 
 |System|Sec|Citadel|Minor|Major|Explo|Ore|Other|
 |-|-|-|-|-|-|-|-|
@@ -18,6 +20,21 @@ The home of DECOY is the Fortizar [K-6K16](https://evemaps.dotlan.net/map/Delve/
 |PUIG-F|-0.67|Astra|-|3|-|Zydrine 1|-|
 |0-HDC8|-0.72|Astra|-|3|-|-|Ice + A0|
 |SVM-3K|-0.63|Astra|-|1|-|-|-|
+|-|-|-|-|-|-|-|-|
+|UEXO-Z|-0.83|Fort |-|1|-|Zydrine 1|-|
+|GY6A-L|-0.53|Atha |-|3|-|Zydrine 1|-|
+|N8D9-Z|-0.48|Atha |-|3|-|Zydrine 1|-|
+|9O-8W1|-0.77|Atha |-|3|-|Zydrine 1*|-|
+|8F-TK3|-0.63|Astra|-|3|-|-|Ice|
+|PF-KUQ|-0.46|Fort |-|3|-|Zydrine 1|-|
+|-|-|-|-|-|-|-|-|
+|7-K6UE|-0.85|Atha |-|3|-|Zydrine 1|-|
+|G-M5L3|-0.78|Astra|2|3|-|Zydrine 1|-|
+|C6Y-ZF|-0.56|Atha |2|-|-|Zydrine 1|-|
+|KBAK-I|-0.64|Atha |2|-|-|Zydrine 1|-|
+|6Z-CKS|-0.57|Tata |-|3|-|Zydrine 1|-|
+|M-SRKS|-0.23|Astra|-|3|-|Zydrine 1|-|
+|-|-|-|-|-|-|-|-|
 
 ---
 

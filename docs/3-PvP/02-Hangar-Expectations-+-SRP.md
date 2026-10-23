@@ -8,13 +8,14 @@ description: Buyback & Market Seeding program
 
 # Hangar Expectations
 
-## K-6K16
+## UEXO-Z
 This is our main stager where deathclones should live. You should have something for the following comps:
 
 - Mains:
   - Carrier (Thanatos/Archon)
   - Leshak Fleet (Leshak, Armageddon Navy, Zarmazd)
   - Machariel (Machariel, Barghest, Stormbringer)
+  - Typhoon (Typhoon, Guardian, Devoter, Damnation, Zarmazd)
   - Oracle (Oracle, Vedmak)
   - Tornado (Tornado, Vigil, Bifrost)
   - Vedmak
@@ -38,15 +39,12 @@ This is our main stager where deathclones should live. You should have something
 
 ---
 
-## K7D-II - Iserlohn Fortress
+## P-ZMZV
 This is the main stager of OnlyFleets and those with MG Amulet/Nirvana sets may join their fleets in Doctrine Ships, otherwise join with tackle/logi.
 
-- OnlyFleets Doctrines:
-  - Redeemer
-  - Nightmare
-  - Leshak
+- WOMP Apex Doctrines:
+  - Machariel
 - Capsules:
-  - Mid-Grade Nirvana
   - Mid-Grade Amulet
 
 
