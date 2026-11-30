@@ -39,7 +39,12 @@ const data = [
   { month: 'March 2026', value: 1853000000 },
   { month: 'April 2026', value: 2293000000 },
   { month: 'May 2026', value: 1628500000 },
-  { month: 'June 2026', value: 935200000 }
+  { month: 'June 2026', value: 935200000 },
+  { month: 'July 2026', value: 6122200000 },
+  { month: 'August 2026', value: 2649200000 },
+  { month: 'September 2026', value: 3237000000 },
+  { month: 'October 2026', value: 5130900000 },
+  { month: 'November 2026', value: 4019600000 },
 ];
 
 const CustomTooltip = ({ active, payload, label }) => {
